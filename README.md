@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+![Six Foot Design Co, on desktop and mobile](.github/assets/banner.jpg)
 
-## Getting Started
+# Six Foot Design Co
 
-First, run the development server:
+The website for [Six Foot Design Co](https://www.sixfootdesignco.co.za), a Johannesburg design studio. It shows the studio's work, answers common questions and turns visitors into enquiries. I designed and built it.
+
+**[See it live](https://www.sixfootdesignco.co.za)**
+
+![The home page resizing from 1440px to 390px](.github/assets/demo.webp)
+
+## What's in it
+
+- **Portfolio:** a project grid with four detailed project pages.
+- **Studio pages:** home, about, shop, FAQ, contact and legal.
+- **Enquiry form:** sends one branded email to the studio and one to the client, with rate limiting, validation and bot checks on the server.
+- **Motion:** headlines and sections animated with GSAP and CSS.
+- **Search and security:** page metadata, a sitemap and a strict content security policy.
+
+## Built with
+
+Next.js 16, React 19, TypeScript, CSS Modules, GSAP and Resend. Hosted on Vercel.
+
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [localhost:3000](http://localhost:3000). The site runs without any keys. To send real emails from the form, add these to `.env.local`:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+RESEND_API_KEY=
+FROM_EMAIL=
+BUSINESS_EMAIL=
+```
